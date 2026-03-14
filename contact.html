@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系创意设计工作室，了解我们的网站设计、图文编辑、排版设计、活动宣传和素材收集服务，为您的企业提供专业的解决方案。">
+    <meta name="keywords" content="联系我们,创意设计工作室,网站设计服务,图文编辑服务">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="创意设计工作室">
+    <meta name="theme-color" content="#3498db">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="canonical" href="http://localhost:8000/contact.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+    <title>联系我们 - 创意设计工作室</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav class="navbar" aria-label="主导航">
+            <div class="logo" itemscope itemtype="https://schema.org/Organization">
+                <h1 itemprop="name">创意设计工作室</h1>
+            </div>
+            <ul class="nav-links" aria-hidden="false" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="services.html">服务</a></li>
+                <li><a href="portfolio.html">作品</a></li>
+                <li><a href="contact.html" aria-current="page">联系我们</a></li>
+            </ul>
+            <button class="burger" role="button" aria-expanded="false" aria-controls="navMenu" aria-label="菜单切换">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </button>
+        </nav>
+    </header>
+
+    <!-- 联系页面内容 -->
+    <section class="contact-page">
+        <div class="container">
+            <h2>联系我们</h2>
+            
+            <!-- 联系表单 -->
+            <form class="contact-form" aria-label="联系表单">
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="phone">电话</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="subject">主题</label>
+                    <input type="text" id="subject" name="subject" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message">留言</label>
+                    <textarea id="message" name="message" required aria-required="true" aria-label="留言内容"></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit" aria-label="提交表单">提交</button>
+                </div>
+            </form>
+            
+            <!-- 联系信息 -->
+            <div class="contact-info">
+                <h2>联系方式</h2>
+                <div class="contact-details">
+                    <div class="contact-item" itemscope itemtype="https://schema.org/ContactPoint">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <p itemprop="email">2023108653@qq.com</p>
+                    </div>
+                    <div class="contact-item" itemscope itemtype="https://schema.org/ContactPoint">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <p itemprop="telephone">123-456-7890</p>
+                    </div>
+                    <div class="contact-item" itemscope itemtype="https://schema.org/PostalAddress">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <p itemprop="addressLocality">广州理工学院</p>
+                    </div>
+                    <div class="contact-item" itemscope itemtype="https://schema.org/OpeningHoursSpecification">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        <p itemprop="description">周一至周五: 9:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer itemscope itemtype="https://schema.org/Organization">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 itemprop="name">创意设计工作室</h3>
+                    <p itemprop="description">专业的网站设计与内容管理服务提供商</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="services.html">服务</a></li>
+                        <li><a href="portfolio.html">作品</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>关注我们</h4>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-weixin"></i></a></li>
+                        <li><a href="#"><i class="fab fa-weibo"></i></a></li>
+                        <li><a href="#"><i class="fab fa-behance"></i></a></li>
+                        <li><a href="#"><i class="fab fa-dribbble"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span itemprop="name">创意设计工作室</span>. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
